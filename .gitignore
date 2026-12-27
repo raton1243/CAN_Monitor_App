@@ -1,5 +1,11 @@
 .venv/
+
 .vscode/
-**/__pycache__/
+.idea/
+
+__pycache__/
 *.ini
+*.cfg
+
 *.csv
+*.log
