@@ -7,5 +7,10 @@ __pycache__/
 *.ini
 *.cfg
 
+# PyInstaller
+build/
+dist/
+*.spec
+
 *.csv
 *.log
